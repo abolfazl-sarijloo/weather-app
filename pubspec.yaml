@@ -1,0 +1,33 @@
+name: weather_app
+description: اپلیکیشن ساده آب‌وهوا با Flutter و API اوپن‌متئو
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.14.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  # متن‌های آماده‌ی ویجت‌ها به فارسی و چیدمان راست‌به‌چپ
+  flutter_localizations:
+    sdk: flutter
+  # ارسال درخواست HTTP به سرور
+  http: ^1.7.0
+  # ذخیره‌ی شهرها و تنظیمات روی گوشی تا بعد از بستن برنامه هم بمانند
+  shared_preferences: ^2.5.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  # مجموعه‌ای از قوانین پیشنهادی برای تحلیل کد (flutter analyze)
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+
+  fonts:
+    - family: Vazirmatn
+      fonts:
+        - asset: assets/fonts/Vazirmatn-VariableFont_wght.ttf
